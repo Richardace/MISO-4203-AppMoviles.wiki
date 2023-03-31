@@ -7,7 +7,7 @@
 
 # Reuniones Lunes
 
-1. Reunion Martes 28 de Marzo - Planificación de curso y entrega de la semana
+### _1. Reunion Martes 28 de Marzo - Planificación de curso y entrega de la semana_
 
 ![Evidencia Reunion Martes 28](https://user-images.githubusercontent.com/32427075/229220425-2dcce170-6c02-4ab7-847a-58f809ec3ef6.jpg)
 
