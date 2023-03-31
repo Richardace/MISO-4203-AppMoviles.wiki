@@ -7,6 +7,11 @@
 
 # Reuniones Lunes
 
+1. Reunion Martes 28 de Marzo - Planificación de curso y entrega de la semana
+
+![Evidencia Reunion Martes 28](https://user-images.githubusercontent.com/32427075/229220425-2dcce170-6c02-4ab7-847a-58f809ec3ef6.jpg)
+
+
 # Reglas de Trabajo en Equipo
 
 1. Si algún miembro del equipo tiene un problema y esté tarda más de una hora se deberá pedir ayuda a los demás miembros del equipo y coordinar resolver el problema en los espacios designados. 
