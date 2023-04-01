@@ -5,7 +5,9 @@
 3. Oscar Arley Sánchez - [oa.sanchez@uniandes.edu.co](mailto:oa.sanchez@uniandes.edu.co) 
 4. Santiago lozano - [ssa.lozanolo@uniandes.edu.co](mailto:ssa.lozanolo@uniandes.edu.co)
 
-# Reuniones Lunes
+# Reuniones Semana 1
+
+Acta de Reuniones: [Visualizar](https://uniandes-my.sharepoint.com/:w:/g/personal/r_acevedor_uniandes_edu_co/EesZYB1YSkFBmhmutDVlEJ0Bqt0nF_X_l5tLW2FsfkTj9g?e=fiNYPs)
 
 ### _1. Reunion Martes 28 de Marzo - Planificación de curso y entrega de la semana_
 
