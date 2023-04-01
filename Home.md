@@ -11,6 +11,9 @@
 
 ![Evidencia Reunion Martes 28](https://user-images.githubusercontent.com/32427075/229220425-2dcce170-6c02-4ab7-847a-58f809ec3ef6.jpg)
 
+### _2. Reunion Viernes 31 de Marzo - Finalización de Mockups y Repositorio_
+
+![image](https://user-images.githubusercontent.com/32427075/229254749-9dc29dc9-daa3-47c6-8d3c-61472c8c535d.png)
 
 # Reglas de Trabajo en Equipo
 
