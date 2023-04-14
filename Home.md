@@ -23,12 +23,11 @@ Acta de Reuniones: [Visualizar](https://uniandes-my.sharepoint.com/:w:/g/persona
 
 ### _1. Reunion Lunes 10 de Abril - Revisión Correcciones Semana 1_
 
-![image](https://user-images.githubusercontent.com/32427075/232169899-5bcc3731-ec25-4d1c-8b6e-ed1b69008a4f.png)
+![Acta Lunes Semana 2](https://user-images.githubusercontent.com/32427075/232169979-46ef51a0-14c9-4150-b0ec-372b2e93a0c8.jpg)
 
 ### _2. Reunion Viernes 14 de Abril - Revisión final de la entrega de la semana 2_
 
-![image](![image](https://user-images.githubusercontent.com/32427075/232169892-e7477c81-6639-4ee4-8d90-2c8404f55293.png))
-
+![image](https://user-images.githubusercontent.com/32427075/232170002-f7e4d35c-266f-4747-8548-a801e3b6b4a9.png)
 
 # Reglas de Trabajo en Equipo
 
