@@ -19,7 +19,7 @@ Acta de Reuniones: [Visualizar](https://uniandes-my.sharepoint.com/:w:/g/persona
 
 # Reuniones Semana 2
 
-Acta de Reuniones: [Visualizar](https://uniandes-my.sharepoint.com/:w:/g/personal/r_acevedor_uniandes_edu_co/EesZYB1YSkFBmhmutDVlEJ0Bqt0nF_X_l5tLW2FsfkTj9g?e=fiNYPs)
+Acta de Reuniones: [Visualizar](https://drive.google.com/file/d/1SmVFlK5EF3zUMgHUkOFg86rMrdBMVndz/view?usp=sharing)
 
 ### _1. Reunion Lunes 10 de Abril - Revisión Correcciones Semana 1_
 
