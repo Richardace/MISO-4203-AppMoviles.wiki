@@ -17,6 +17,19 @@ Acta de Reuniones: [Visualizar](https://uniandes-my.sharepoint.com/:w:/g/persona
 
 ![image](https://user-images.githubusercontent.com/32427075/229254749-9dc29dc9-daa3-47c6-8d3c-61472c8c535d.png)
 
+# Reuniones Semana 2
+
+Acta de Reuniones: [Visualizar](https://uniandes-my.sharepoint.com/:w:/g/personal/r_acevedor_uniandes_edu_co/EesZYB1YSkFBmhmutDVlEJ0Bqt0nF_X_l5tLW2FsfkTj9g?e=fiNYPs)
+
+### _1. Reunion Lunes 10 de Abril - Revisión Correcciones Semana 1_
+
+![image](https://user-images.githubusercontent.com/32427075/232169899-5bcc3731-ec25-4d1c-8b6e-ed1b69008a4f.png)
+
+### _2. Reunion Viernes 14 de Abril - Revisión final de la entrega de la semana 2_
+
+![image](![image](https://user-images.githubusercontent.com/32427075/232169892-e7477c81-6639-4ee4-8d90-2c8404f55293.png))
+
+
 # Reglas de Trabajo en Equipo
 
 1. Si algún miembro del equipo tiene un problema y esté tarda más de una hora se deberá pedir ayuda a los demás miembros del equipo y coordinar resolver el problema en los espacios designados. 
@@ -24,3 +37,10 @@ Acta de Reuniones: [Visualizar](https://uniandes-my.sharepoint.com/:w:/g/persona
 3. Cuando cada miembro del equipo finalice sus desarrollos se deberá pasar el código a su rama de pruebas, cuando estas finalicen se deberá hacer pull request a la rama de desarrollo. Posterior a la finalización de los sprints, se hará el pull request a la rama principal con todos los miembros del equipo presente. 
 4. Asignar equitativamente la carga de trabajo semanal a cada uno de los integrantes del equipo. 
 5. En caso de no poder asistir a las reuniones semanales, avisar con tiempo al equipo, y preguntar a otro miembro para estar al día con los temas grupales. 
+
+# Frecuencia de reuniones:  
+
+* Lunes 1 hora – 6 P.M 
+* Miércoles 2 hora – 7 P.M 
+* Viernes 3 hora – 6 P.M 
+* Sábado 2 hora – 8 A.M 
