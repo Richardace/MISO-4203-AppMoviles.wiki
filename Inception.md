@@ -6,6 +6,8 @@
 
 # Puntos de Historia de Usuario
 
+[Video calculo puntos de HU]()
+
 ![image](https://user-images.githubusercontent.com/32427075/229249098-100df9a5-97f3-4de8-b3a5-08070911866d.png)
 
 # Listado de Tareas
