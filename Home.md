@@ -27,6 +27,8 @@ Acta de Reuniones: [Visualizar](https://drive.google.com/file/d/1SmVFlK5EF3zUMgH
 
 ### _2. Reunion Viernes 14 de Abril - Revisión final de la entrega de la semana 2_
 
+[Video Reunion](https://drive.google.com/file/d/1StlzNucBXSe2yW3Yq1w9H0ULWmVsrwjB/view?usp=sharing)
+
 ![image](https://user-images.githubusercontent.com/32427075/232170002-f7e4d35c-266f-4747-8548-a801e3b6b4a9.png)
 
 # Reglas de Trabajo en Equipo
