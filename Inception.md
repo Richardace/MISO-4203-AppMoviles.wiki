@@ -6,7 +6,7 @@
 
 # Puntos de Historia de Usuario
 
-[Video calculo puntos de HU]()
+[Video calculo puntos de HU](https://drive.google.com/file/d/1StTduqnLwmtTl1_y-4mGO19slDCCmmZr/view?usp=sharing)
 
 ![image](https://user-images.githubusercontent.com/32427075/229249098-100df9a5-97f3-4de8-b3a5-08070911866d.png)
 
