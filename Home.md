@@ -37,9 +37,7 @@ Acta de Reuniones: [Visualizar](https://drive.google.com/file/d/1SmVFlK5EF3zUMgH
 
 ### _1. Reunion Sabado 22 de Abril - Revisión Correcciones Semana 1_
 
-![Acta Lunes Semana 2](https://user-images.githubusercontent.com/32427075/233907812-ded6437f-82bc-46f2-b3bc-b220f895df9c.jpg)
-
-![image](https://user-images.githubusercontent.com/32427075/232170002-f7e4d35c-266f-4747-8548-a801e3b6b4a9.png)
+![image](https://user-images.githubusercontent.com/32427075/233907812-ded6437f-82bc-46f2-b3bc-b220f895df9c.jpg)
 
 # Reglas de Trabajo en Equipo
 
