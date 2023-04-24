@@ -31,6 +31,16 @@ Acta de Reuniones: [Visualizar](https://drive.google.com/file/d/1SmVFlK5EF3zUMgH
 
 ![image](https://user-images.githubusercontent.com/32427075/232170002-f7e4d35c-266f-4747-8548-a801e3b6b4a9.png)
 
+# Reuniones Semana 3
+
+Acta de Reuniones: [Visualizar](https://drive.google.com/file/d/1SmVFlK5EF3zUMgHUkOFg86rMrdBMVndz/view?usp=sharing)
+
+### _1. Reunion Sabado 22 de Abril - Revisión Correcciones Semana 1_
+
+![Acta Lunes Semana 2](https://user-images.githubusercontent.com/32427075/233907812-ded6437f-82bc-46f2-b3bc-b220f895df9c.jpg)
+
+![image](https://user-images.githubusercontent.com/32427075/232170002-f7e4d35c-266f-4747-8548-a801e3b6b4a9.png)
+
 # Reglas de Trabajo en Equipo
 
 1. Si algún miembro del equipo tiene un problema y esté tarda más de una hora se deberá pedir ayuda a los demás miembros del equipo y coordinar resolver el problema en los espacios designados. 
