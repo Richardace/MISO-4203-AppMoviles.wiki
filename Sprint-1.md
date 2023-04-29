@@ -4,4 +4,4 @@
 ## Diagrama de clases.
 ## Diagrama de datos.
 ## Diagrama de componentes.
-# Diagrama GUI
+## Diagrama GUI
