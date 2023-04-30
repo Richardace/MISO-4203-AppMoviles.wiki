@@ -39,6 +39,14 @@ Acta de Reuniones: [Visualizar](https://drive.google.com/file/d/1SmVFlK5EF3zUMgH
 
 ![image](https://user-images.githubusercontent.com/32427075/233907812-ded6437f-82bc-46f2-b3bc-b220f895df9c.jpg)
 
+# Reuniones Semana 4
+
+Acta de Reuniones: [Visualizar](https://drive.google.com/file/d/1SmVFlK5EF3zUMgHUkOFg86rMrdBMVndz/view?usp=sharing)
+
+### _1. Reunion Sabado 29 de Abril - Definición final de la entrega Sprint 1_
+
+![Evidencia Meet 2 30 Abril](https://user-images.githubusercontent.com/32427075/235372605-98429f3e-9b82-4ca1-92bd-4bdfe92dd4ec.jpg)
+
 # Reglas de Trabajo en Equipo
 
 1. Si algún miembro del equipo tiene un problema y esté tarda más de una hora se deberá pedir ayuda a los demás miembros del equipo y coordinar resolver el problema en los espacios designados. 
