@@ -1,10 +1,21 @@
 # Instalador aplicación vinilo APK.
-[link descarga](https://github.com/Richardace/MISO-4203-AppMoviles/releases/tag/sprint-v1.0.0)
+[Link Descarga Aplicacion APK](https://github.com/Richardace/MISO-4203-AppMoviles/releases/tag/sprint-v1.0.0)
 # Estrategia de pruebas
-# Diseño arquitectónico
-## Diagrama de clases.
-## Diagrama de datos.
-## Diagrama de componentes.
-## Diagrama GUI
+[Link Descarga Estrategia de Pruebas con el resultado de pruebas manuales](https://drive.google.com/file/d/1VS3qmUSeDXbnRVZrKQtf46t8Evk-ZsUt/view?usp=sharing)
+
+* Diagrama de Contexto.
+
+![image](https://user-images.githubusercontent.com/32427075/235372452-43fb3bee-48bc-46df-93d1-11ea5273f43c.png)
+
+* Diagrama de datos.
+
+![image](https://user-images.githubusercontent.com/32427075/235372425-98bcad71-0374-40f0-9fcd-2d23d3687334.png)
+
+* Diagrama de componentes.
+
+![image](https://user-images.githubusercontent.com/32427075/235372349-ed830f21-9a30-4892-83ed-b9f57bd7e6b9.png)
+
+* Diagrama GUI
+
 ![image](https://user-images.githubusercontent.com/111307672/235328386-369cb0d5-322e-434d-9b90-9df1a52bc387.png)
 
