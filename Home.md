@@ -41,7 +41,7 @@ Acta de Reuniones: [Visualizar](https://drive.google.com/file/d/1SmVFlK5EF3zUMgH
 
 # Reuniones Semana 4
 
-Acta de Reuniones: [Visualizar](https://drive.google.com/file/d/1SmVFlK5EF3zUMgHUkOFg86rMrdBMVndz/view?usp=sharing)
+Acta de Reuniones: [Visualizar](https://drive.google.com/file/d/1VUPRAumBodVr5PgZ6JRrKePWt4bpwV-e/view?usp=sharing)
 
 ### _1. Reunion Sabado 29 de Abril - Definición final de la entrega Sprint 1_
 
