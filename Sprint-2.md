@@ -17,5 +17,6 @@
 
 * Diagrama GUI
 
-![image](https://user-images.githubusercontent.com/111307672/235328386-369cb0d5-322e-434d-9b90-9df1a52bc387.png)
+![image](https://github.com/Richardace/MISO-4203-AppMoviles/assets/111309600/2e21c9af-d23a-43ab-8dc4-39709daefa90)
+)
 
