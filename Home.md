@@ -47,6 +47,22 @@ Acta de Reuniones: [Visualizar](https://drive.google.com/file/d/1VUPRAumBodVr5Pg
 
 ![Evidencia Meet 2 30 Abril](https://user-images.githubusercontent.com/32427075/235372605-98429f3e-9b82-4ca1-92bd-4bdfe92dd4ec.jpg)
 
+# Reuniones Semana 5 - 6
+
+Acta de Reuniones: [Visualizar](https://drive.google.com/file/d/1VUPRAumBodVr5PgZ6JRrKePWt4bpwV-e/view?usp=sharing)
+
+### _1. Reunion Sabado 12 de mayo - Definición final de la entrega Sprint 2_
+
+![Evidencia reunion 12-05](https://github.com/Richardace/MISO-4203-AppMoviles/assets/32427075/5b3db264-a02d-4182-819e-18bd6658fa3d)
+
+### _2. Reunion Sabado 13 de mayo - Definición final de la entrega Sprint 2_
+
+![Evidencia Reunion 13-05](https://github.com/Richardace/MISO-4203-AppMoviles/assets/32427075/87b5efa3-a170-49fd-9e8f-8e316011d7e7)
+
+### _3. Reunion Sabado 13 de mayo - Grabación del video con la entrega completa del sprint 2_
+
+[VIDEO]
+
 # Reglas de Trabajo en Equipo
 
 1. Si algún miembro del equipo tiene un problema y esté tarda más de una hora se deberá pedir ayuda a los demás miembros del equipo y coordinar resolver el problema en los espacios designados. 
