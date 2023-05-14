@@ -22,3 +22,9 @@
 # Reporte Perfilamiento App
 ## Ejecución de perfilamiento general
 ![image](https://github.com/Richardace/MISO-4203-AppMoviles/assets/111307672/d96c963f-ef8c-4523-8282-a6b82b386da6)
+## Reporte Uso CPU
+![image](https://github.com/Richardace/MISO-4203-AppMoviles/assets/111307672/d2285998-6f8c-4097-a794-7c501209a19e)
+## Reporte Uso Memoria
+![image](https://github.com/Richardace/MISO-4203-AppMoviles/assets/111307672/14d0c57e-96d7-45c4-970a-47ac1c942df9)
+## Reporte Uso Energía
+![image](https://github.com/Richardace/MISO-4203-AppMoviles/assets/111307672/407c5f8d-86cb-440b-9998-7175bb98f334)
