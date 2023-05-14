@@ -11,7 +11,7 @@
 
 ![image](https://user-images.githubusercontent.com/32427075/235372425-98bcad71-0374-40f0-9fcd-2d23d3687334.png)
 
-* Diagrama de componentes.
+# Diagrama de componentes.
 
 ![image](https://user-images.githubusercontent.com/32427075/235372349-ed830f21-9a30-4892-83ed-b9f57bd7e6b9.png)
 
@@ -19,4 +19,6 @@
 
 ![image](https://github.com/Richardace/MISO-4203-AppMoviles/assets/32427075/35531363-8439-4975-b763-cb853f625e2e)
 
+* Reporte Perfilamiento App
+[Perfilamiento](https://github.com/Richardace/MISO-4203-AppMoviles/wiki/Reporte-del-Perfilamiento-de-la-app)
 
