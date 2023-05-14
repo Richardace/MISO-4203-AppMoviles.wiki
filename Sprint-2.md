@@ -31,10 +31,7 @@ También se implementaron optimización bajo cache
 ![image](https://github.com/Richardace/MISO-4203-AppMoviles/assets/111307672/79e2b590-76ea-448a-89d5-0b36836d61e0)
 
 ## Cache imágenes.
-
-
-
-## Cache imágenes
+![image](https://github.com/Richardace/MISO-4203-AppMoviles/assets/111307672/f01bbf39-5f84-4b05-bb79-2b9a22b18700)
 
 # Reporte Perfilamiento App
 ## Ejecución de perfilamiento general
