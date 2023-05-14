@@ -49,7 +49,7 @@ Acta de Reuniones: [Visualizar](https://drive.google.com/file/d/1VUPRAumBodVr5Pg
 
 # Reuniones Semana 5 - 6
 
-Acta de Reuniones: [Visualizar](https://drive.google.com/file/d/1VUPRAumBodVr5PgZ6JRrKePWt4bpwV-e/view?usp=sharing)
+Acta de Reuniones: [Visualizar](https://drive.google.com/file/d/1YAxCqwOCX0O2q-Mah0YVduwEgeoyaXTz/view?usp=sharing)
 
 ### _1. Reunion Sabado 12 de mayo - Definición final de la entrega Sprint 2_
 
