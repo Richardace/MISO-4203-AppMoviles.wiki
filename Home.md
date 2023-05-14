@@ -61,7 +61,7 @@ Acta de Reuniones: [Visualizar](https://drive.google.com/file/d/1VUPRAumBodVr5Pg
 
 ### _3. Reunion Sabado 13 de mayo - Grabación del video con la entrega completa del sprint 2_
 
-[VIDEO]
+[Video Presentación Entrega Sprint 2](https://drive.google.com/file/d/1Y8Do2sC3vNHJFOYf8tSG6wU0BgWbxMGK/view?usp=sharing)
 
 # Reglas de Trabajo en Equipo
 
