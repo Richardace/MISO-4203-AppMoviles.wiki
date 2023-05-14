@@ -25,6 +25,16 @@ Se realizaron ajuste a nivel de evitar bloqueos del hilo principal usando Corrut
 ![image](https://github.com/Richardace/MISO-4203-AppMoviles/assets/111307672/4e06e62c-75b0-4685-8323-7cdb3033678a)
 ![image](https://github.com/Richardace/MISO-4203-AppMoviles/assets/111307672/7150c15e-530e-43b7-b9dd-47fccd683116)
 
+También se implementaron optimización bajo cache
+## Cache estructuras
+![image](https://github.com/Richardace/MISO-4203-AppMoviles/assets/111307672/38609008-3125-4ad1-b67b-f1c726ee09d2)
+![image](https://github.com/Richardace/MISO-4203-AppMoviles/assets/111307672/79e2b590-76ea-448a-89d5-0b36836d61e0)
+
+## Cache imágenes.
+
+
+
+## Cache imágenes
 
 # Reporte Perfilamiento App
 ## Ejecución de perfilamiento general
