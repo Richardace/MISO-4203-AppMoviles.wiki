@@ -19,6 +19,6 @@
 
 ![image](https://github.com/Richardace/MISO-4203-AppMoviles/assets/32427075/35531363-8439-4975-b763-cb853f625e2e)
 
-* Reporte Perfilamiento App
+# Reporte Perfilamiento App
 [Perfilamiento](https://github.com/Richardace/MISO-4203-AppMoviles/wiki/Reporte-del-Perfilamiento-de-la-app)
 
