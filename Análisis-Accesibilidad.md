@@ -137,9 +137,64 @@
 
 **Crear Artista**
 <br>
-<img alt="Inicio" src="https://github.com/Richardace/MISO-4203-AppMoviles/assets/111307672/c7368e31-7863-406d-8c6f-614cfeb163b6"  width="200" >
+<img alt="Inicio" src="https://github.com/Richardace/MISO-4203-AppMoviles/assets/111307672/fdf66c85-b1cd-4265-94d7-9210cae52950"  width="200" >
 
 *Hallazgos*
+
+|Elemento táctil|
+|---------------|
+|com.moviles.vinilos:id/backButton|
+|El tamaño de este elemento es 34dp x 34dp. ¿Por qué no aumentas la anchura del elemento táctil a 48dp y la altura a 48dp, o un valor superior?|
+
+|Etiqueta del elemento|
+|---------------------|
+|com.moviles.vinilos:id/backButton|
+|Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla.|
+
+|Contraste del texto|
+|-------------------|
+|com.moviles.vinilos:id/nombreArtista|
+|La relación de contraste del texto del elemento es 2.65. Esta cifra se basa en un color de primer plano estimado de #9A9A9A y un color de fondo estimado de #F8F8F8. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4.50 o a un valor superior.|
+
+|Contraste del texto|
+|-------------------|
+|com.moviles.vinilos:id/imagenArtista|
+|La relación de contraste del texto del elemento es 2.65. Esta cifra se basa en un color de primer plano estimado de #9A9A9A y un color de fondo estimado de #F8F8F8. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4.50 o a un valor superior.|
+
+|Contraste del texto|
+|-------------------|
+|com.moviles.vinilos:id/descripcionArtista|
+|La relación de contraste del texto del elemento es 2.65. Esta cifra se basa en un color de primer plano estimado de #9A9A9A y un color de fondo estimado de #F8F8F8. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4.50 o a un valor superior.|
+
+|Contraste del texto|
+|-------------------|
+|com.moviles.vinilos:id/birthDateArtista|
+|La relación de contraste del texto del elemento es 2.65. Esta cifra se basa en un color de primer plano estimado de #9A9A9A y un color de fondo estimado de #F8F8F8. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4.50 o a un valor superior.|
+
+|Ajuste de texto|
+|---------------|
+|com.moviles.vinilos:id/nombreArtista|
+|Prueba a modificar los LayoutParams para permitir que el texto se amplíe.|
+
+|Ajuste de texto|
+|---------------|
+|com.moviles.vinilos:id/imagenArtista|
+|Prueba a modificar los LayoutParams para permitir que el texto se amplíe.|
+
+|Ajuste de texto|
+|---------------|
+|com.moviles.vinilos:id/descripcionArtista|
+|Prueba a modificar los LayoutParams para permitir que el texto se amplíe.|
+
+|Ajuste de texto|
+|---------------|
+|com.moviles.vinilos:id/birthDateArtista|
+|Prueba a modificar los LayoutParams para permitir que el texto se amplíe.|
+
+|Ajuste de texto|
+|---------------|
+|com.moviles.vinilos:id/SaveArtistbutton|
+|Prueba a modificar los LayoutParams para permitir que el texto se amplíe.|
 
 ## Después
 
