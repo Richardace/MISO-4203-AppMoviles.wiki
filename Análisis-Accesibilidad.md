@@ -1,6 +1,7 @@
 #  Accessibility Scanner
 ## Antes
 **Inicio**
+<br>
 <img alt="Inicio" src="https://github.com/Richardace/MISO-4203-AppMoviles/assets/111307672/bb5f3800-a6f9-4d0b-a459-c5524f8139c2"  width="200" >
 
 *Hallazgos*
@@ -16,6 +17,7 @@
 |Prueba a modificar los LayoutParams para permitir que el texto se amplíe.|
 
 **Visitante**
+<br>
 <img alt="Inicio" src="https://github.com/Richardace/MISO-4203-AppMoviles/assets/111307672/598dd672-068b-4695-9de3-f141394f0451"  width="200" >
 
 *Hallazgos*
