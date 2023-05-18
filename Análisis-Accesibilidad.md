@@ -255,6 +255,46 @@
 |[0,634][1080,855]|
 |El texto hablado de este elemento en el que se puede hacer clic: "Mario Casallas" es idéntico al de otros 3 elementos.|
 
+**Menu Coleccionista**
+<br>
+<img alt="Menu Coleccionista" src="https://github.com/Richardace/MISO-4203-AppMoviles/assets/111307672/607e8e02-5471-4e21-ac59-1d9adfc97fca"  width="200" >
+
+*Hallazgos*
+
+|Elemento táctil|
+|---------------|
+|com.moviles.vinilos:id/backButton|
+|El tamaño de este elemento es 34dp x 34dp. ¿Por qué no aumentas la anchura del elemento táctil a 48dp y la altura a 48dp, o un valor superior?|
+
+|Etiqueta del elemento|
+|---------------|
+|com.moviles.vinilos:id/backButton|
+|Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla.|
+
+|Etiqueta del elemento|
+|---------------|
+|com.moviles.vinilos:id/addalbumcoleccion|
+|Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla.|
+
+|Ajuste de texto|
+|---------------|
+|com.moviles.vinilos:id/textView|
+|Prueba a modificar los LayoutParams para permitir que el texto se amplíe.|
+
+|Descripciones de elementos|
+|---------------|
+|[0,1297][1080,1441]|
+|El texto hablado de este elemento en el que se puede hacer clic: "A Night at the Opera" es idéntico al de otros 1 elementos.|
+
+|Descripciones de elementos|
+|---------------|
+|[0,778][1080,865]|
+|El texto hablado de este elemento en el que se puede hacer clic: "Ocean" es idéntico al de otros 2 elementos.|
+
+|Descripciones de elementos|
+|---------------|
+|[0,865][1080,1009]|
+|El texto hablado de este elemento en el que se puede hacer clic: "Sueño" es idéntico al de otros 4 elementos.|
 
 ## Después
 
