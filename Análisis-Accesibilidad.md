@@ -52,7 +52,57 @@
 <img alt="Inicio" src="https://github.com/Richardace/MISO-4203-AppMoviles/assets/111307672/c7368e31-7863-406d-8c6f-614cfeb163b6"  width="200" >
 
 *Hallazgos*
+|Elemento táctil|
+|----------------|
+|com.moviles.vinilos:id/backButton|
+|El tamaño de este elemento es 34dp x 34dp. ¿Por qué no aumentas la anchura del elemento táctil a 48dp y la altura a 48dp, o un valor superior?|
 
+|Etiqueta del elemento|
+----------------------|
+|com.moviles.vinilos:id/backButton|
+|Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla.|
+
+|Etiqueta del elemento|
+|---------------------|
+|com.moviles.vinilos:id/addartistbutton|
+|Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla.|
+
+|Ajuste de texto|
+|-------------------------------|
+|com.moviles.vinilos:id/textView|
+|Prueba a modificar los LayoutParams para permitir que el texto se amplíe.|
+
+|Contraste de la imagen|
+|----------------------|
+|com.moviles.vinilos:id/bandImage|
+|La relación de contraste de la imagen es 2.34. Esta relación se basa en un color de primer plano estimado de #A9A9AC y un color de fondo estimado de #FFFFFF. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior?|
+
+|Contraste de la imagen|
+|--------------------------------|
+|com.moviles.vinilos:id/bandImage|
+|La relación de contraste de la imagen es 2.34. Esta relación se basa en un color de primer plano estimado de #A9A9AC y un color de fondo estimado de #FFFFFF. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior?|
+
+|Contraste de la imagen|
+|--------------------------------|
+|com.moviles.vinilos:id/bandImage|
+|La relación de contraste de la imagen es 2.34. Esta relación se basa en un color de primer plano estimado de #A9A9AC y un color de fondo estimado de #FFFFFF. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior?|
+
+|Contraste de la imagen|
+|-----------------------|
+|com.moviles.vinilos:id/bandImage|
+|La relación de contraste de la imagen es 2.34. Esta relación se basa en un color de primer plano estimado de #A9A9AC y un color de fondo estimado de #FFFFFF. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior?|
+
+|Contraste de la imagen|
+|-----------------------|
+|com.moviles.vinilos:id/bandImage|
+|La relación de contraste de la imagen es 2.34. Esta relación se basa en un color de primer plano estimado de #A9A9AC y un color de fondo estimado de #FFFFFF. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior?|
+
+|Descripciones de elementos|
+|--------------------------|
+|[0,634][1080,671]|
+|El texto hablado de este elemento en el que se puede hacer clic: "a" es idéntico al de otros 1 elementos.|
+
+# 9
 |Elemento táctil|
 |---------------|
 |com.moviles.vinilos:id/backButton|
@@ -82,6 +132,14 @@
 |---------------|
 |com.moviles.vinilos:id/band_recycler_view|
 |Prueba a modificar los LayoutParams para permitir que el texto se amplíe.|
+
+
+
+**Crear Artista**
+<br>
+<img alt="Inicio" src="https://github.com/Richardace/MISO-4203-AppMoviles/assets/111307672/c7368e31-7863-406d-8c6f-614cfeb163b6"  width="200" >
+
+*Hallazgos*
 
 ## Después
 
