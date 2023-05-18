@@ -165,7 +165,7 @@
 
 **Listado Albunes**
 <br>
-<img alt="Listado Albunes" src="https://github.com/Richardace/MISO-4203-AppMoviles/assets/111307672/6d552b44-3d75-4d5f-ba88-e041090f34d4"  width="200" >
+<img alt="Añadir Álbum a Coleccionista" src="https://github.com/Richardace/MISO-4203-AppMoviles/assets/111307672/56a92df8-1a7b-44d3-97c5-e28db85f34a8"  width="200" >
 
 *Hallazgos*
 
@@ -298,7 +298,7 @@
 
 **Añadir Álbum a Coleccionista**
 <br>
-<img alt="Añadir Álbum a Coleccionista" src="https://github.com/Richardace/MISO-4203-AppMoviles/assets/111307672/56a92df8-1a7b-44d3-97c5-e28db85f34a8"  width="200" >
+<img alt="Listado Albunes" src="https://github.com/Richardace/MISO-4203-AppMoviles/assets/111307672/6d552b44-3d75-4d5f-ba88-e041090f34d4"  width="200" >
 
 *Hallazgos*
 |Elemento táctil|
