@@ -336,9 +336,11 @@ Contraste de la imagen|
 |com.moviles.vinilos:id/band_recycler_view|
 |Prueba a modificar los LayoutParams para permitir que el texto se amplíe.|
 
-## Después
 
 # Lint
+Verificación hecha con Android Studio.
 
 ## Antes
-## Después
+![image](https://github.com/Richardace/MISO-4203-AppMoviles/assets/111307672/e0f3039b-3624-4f79-9bf2-0d45bdfde948)
+
+
