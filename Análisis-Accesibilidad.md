@@ -1,7 +1,7 @@
 #  Accessibility Scanner
 ## Antes
 **Inicio**
-![screen10|50](https://github.com/Richardace/MISO-4203-AppMoviles/assets/111307672/60fe137d-7a35-4919-a356-86784d618a6b)
+![screen10](https://github.com/Richardace/MISO-4203-AppMoviles/assets/111307672/60fe137d-7a35-4919-a356-86784d618a6b|width=50)
 *Hallazgos*
 * _Ajuste de texto_
 > com.moviles.vinilos:id/visitorButton
