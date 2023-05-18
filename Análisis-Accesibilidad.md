@@ -351,4 +351,9 @@ Verificación hecha con Android Studio.
 ## Antes
 ![image](https://github.com/Richardace/MISO-4203-AppMoviles/assets/111307672/e0f3039b-3624-4f79-9bf2-0d45bdfde948)
 
+## Después
+Ya no aparecen las advertencias de accesibilidad.
+![image](https://github.com/Richardace/MISO-4203-AppMoviles/assets/111307672/2ce00619-0c64-4dc0-bf12-e04788a2719f)
+
+
 
