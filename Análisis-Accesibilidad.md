@@ -338,6 +338,12 @@ Contraste de la imagen|
 |com.moviles.vinilos:id/band_recycler_view|
 |Prueba a modificar los LayoutParams para permitir que el texto se amplíe.|
 
+## Después
+Los fríame que están marcados con algún hallazgo corresponde a una imagen por defecto que muestra y esta contiene unas líneas blancas para efecto no procede como un hallazgo valido.
+<br>
+<img alt="Listado Albunes" src="https://github.com/Richardace/MISO-4203-AppMoviles/assets/111307672/902d57c6-6c8a-423d-8ff2-928041f37241"  width="350" >
+<br>
+<img alt="Listado Albunes" src="https://github.com/Richardace/MISO-4203-AppMoviles/assets/111307672/0c76d11e-472a-4edb-b341-044e0a6c541f"  width="300" >
 
 # Lint
 Verificación hecha con Android Studio.
