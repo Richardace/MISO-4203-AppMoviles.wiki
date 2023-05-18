@@ -175,22 +175,27 @@
 |El tamaño de este elemento es 34dp x 34dp. ¿Por qué no aumentas la anchura del elemento táctil a 48dp y la altura a 48dp, o un valor superior?|
 
 |Etiqueta del elemento|
-|---------------------|
+|---------------|
 |com.moviles.vinilos:id/backButton|
 |Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla.|
 
-|Contraste de la imagen|
-|----------------------|
+|Etiqueta del elemento|
+|---------------|
+|com.moviles.vinilos:id/addartistbutton|
+|Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla.|
+
+Contraste de la imagen|
+|---------------|
 |com.moviles.vinilos:id/albumImage|
 |La relación de contraste de la imagen es 1.21. Esta relación se basa en un color de primer plano estimado de #83E9B1 y un color de fondo estimado de #3DDC84. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior?|
 
 |Contraste de la imagen|
-|----------------------|
+|---------------|
 |com.moviles.vinilos:id/albumImage|
 |La relación de contraste de la imagen es 1.21. Esta relación se basa en un color de primer plano estimado de #83E9B1 y un color de fondo estimado de #3DDC84. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior?|
 
 |Contraste de la imagen|
-|----------------------|
+|---------------|
 |com.moviles.vinilos:id/albumImage|
 |La relación de contraste de la imagen es 1.21. Esta relación se basa en un color de primer plano estimado de #83E9B1 y un color de fondo estimado de #3DDC84. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior?|
 
@@ -198,6 +203,8 @@
 |---------------|
 |com.moviles.vinilos:id/band_recycler_view|
 |Prueba a modificar los LayoutParams para permitir que el texto se amplíe.|
+
+
 
 **Listado Coleccionistas**
 <br>
@@ -307,27 +314,22 @@
 |El tamaño de este elemento es 34dp x 34dp. ¿Por qué no aumentas la anchura del elemento táctil a 48dp y la altura a 48dp, o un valor superior?|
 
 |Etiqueta del elemento|
-|---------------|
+|---------------------|
 |com.moviles.vinilos:id/backButton|
 |Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla.|
 
-|Etiqueta del elemento|
-|---------------|
-|com.moviles.vinilos:id/addartistbutton|
-|Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla.|
-
-Contraste de la imagen|
-|---------------|
+|Contraste de la imagen|
+|----------------------|
 |com.moviles.vinilos:id/albumImage|
 |La relación de contraste de la imagen es 1.21. Esta relación se basa en un color de primer plano estimado de #83E9B1 y un color de fondo estimado de #3DDC84. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior?|
 
 |Contraste de la imagen|
-|---------------|
+|----------------------|
 |com.moviles.vinilos:id/albumImage|
 |La relación de contraste de la imagen es 1.21. Esta relación se basa en un color de primer plano estimado de #83E9B1 y un color de fondo estimado de #3DDC84. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior?|
 
 |Contraste de la imagen|
-|---------------|
+|----------------------|
 |com.moviles.vinilos:id/albumImage|
 |La relación de contraste de la imagen es 1.21. Esta relación se basa en un color de primer plano estimado de #83E9B1 y un color de fondo estimado de #3DDC84. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior?|
 
