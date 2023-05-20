@@ -1,5 +1,5 @@
 # Instalador aplicación vinilo APK.
-[Link Descarga Aplicacion APK](https://github.com/Richardace/MISO-4203-AppMoviles/releases/tag/sprint-v2.0.0)
+[Link Descarga Aplicacion APK]()
 # Estrategia de pruebas
 [Link Descarga Estrategia de Pruebas con el resultado de pruebas manuales](https://drive.google.com/file/d/1Y7iv5Gd4O9BQ0Gg1hmLeR6dnU9OVtZlk/view?usp=sharing)
 # Diagramas arquitectonicos
