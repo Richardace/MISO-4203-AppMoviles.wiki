@@ -17,7 +17,8 @@
 
 * Diagrama GUI
 
-![image](https://github.com/Richardace/MISO-4203-AppMoviles/assets/32427075/35531363-8439-4975-b763-cb853f625e2e)
+![image](https://github.com/Richardace/MISO-4203-AppMoviles/assets/111307672/99389a69-2440-4e30-8c39-d179be505e26)
+
 # Micro-Optimizaciones.
 Se realizaron ajuste a nivel de evitar bloqueos del hilo principal usando Corrutinas.
 
