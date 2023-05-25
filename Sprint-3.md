@@ -401,8 +401,10 @@ Ya no aparecen las advertencias de accesibilidad.
 ![image](https://github.com/Richardace/MISO-4203-AppMoviles/assets/111307672/2ce00619-0c64-4dc0-bf12-e04788a2719f)
 
 ## Mejoras Accesibilidad
-Las siguientes fueros las practicas usadas para revolver algunos problemas de accesibilidad antes mencionados.
+Las siguientes fueron las practicas usadas para revolver algunos problemas de accesibilidad antes mencionados.
+
 ![image](https://github.com/Richardace/MISO-4203-AppMoviles/assets/111307672/170006ac-3b66-405d-b65c-9d6a2ffa6955)
+
 * Tamaño de layout con dimensiones mínimas para poder interactuar con los controles.
 * Los controles implementan un contentDescription o una descripción de los elementos.
 * Los colores de los textos cumplen con el criterio de contraste con el color de fondo.
