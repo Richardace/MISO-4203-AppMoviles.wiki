@@ -63,9 +63,13 @@ Acta de Reuniones: [Visualizar](https://drive.google.com/file/d/1YAxCqwOCX0O2q-M
 
 [Video Presentación Entrega Sprint 2](https://drive.google.com/file/d/1Y8Do2sC3vNHJFOYf8tSG6wU0BgWbxMGK/view?usp=sharing)
 
-# Reuniones Semana 7
+# Reuniones Semana 7 y 8
 
 ### _1. Reunion Viernes 19 de mayo - Revisión y Analisis de la entrega final (Sprint 3)_
+
+![Evidencia 19-052023](https://github.com/Richardace/MISO-4203-AppMoviles/assets/32427075/84b0a3c8-e015-43b6-b6c0-cf2504cf9148)
+
+### _2. Reunion Martes 23 de mayo - Conclusión de la entrega final (Sprint 3)_
 
 ![Evidencia 19-052023](https://github.com/Richardace/MISO-4203-AppMoviles/assets/32427075/84b0a3c8-e015-43b6-b6c0-cf2504cf9148)
 
