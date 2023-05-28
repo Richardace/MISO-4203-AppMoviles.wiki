@@ -7,7 +7,7 @@ Pruebas Realizadas:
 - Monkey ADB
 - Ripper USANDO TestLab de Firebase 
 
-[Link Descarga Estrategia de Pruebas con el resultado de pruebas manuales](https://drive.google.com/file/d/1ZC0zTs_aiTwtV4zF_WQ6x-UBhdtNoFYx/view?usp=sharing)
+[Link Descarga Estrategia de Pruebas con el resultado de todas las pruebas realizadas](https://drive.google.com/file/d/1ZC0zTs_aiTwtV4zF_WQ6x-UBhdtNoFYx/view?usp=sharing)
 # Diagramas arquitectonicos
 * Diagrama de Contexto.
 
