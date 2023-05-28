@@ -1,6 +1,12 @@
 # Instalador aplicación vinilo APK.
 [Link Descarga Aplicacion APK](https://drive.google.com/file/d/1Ys4Kgm0ytSgGLpSN7qINm9R6eLkKrkC5/view?usp=sharing)
 # Estrategia de pruebas
+Pruebas Realizadas:
+- Manuales
+- E2E Usando Express
+- Monkey ADB
+- Ripper USANDO TestLab de Firebase 
+
 [Link Descarga Estrategia de Pruebas con el resultado de pruebas manuales](https://drive.google.com/file/d/1ZC0zTs_aiTwtV4zF_WQ6x-UBhdtNoFYx/view?usp=sharing)
 # Diagramas arquitectonicos
 * Diagrama de Contexto.
